@@ -1,12 +1,12 @@
 {
   "source": "https://scholar.google.com/citations?user=hZgi4BgAAAAJ",
-  "updated": "2026-11-29T11:52:22Z",
-  "citations": 501,
+  "updated": "2026-12-01T20:57:59Z",
+  "citations": 502,
   "h_index": 10,
   "i10_index": 10,
   "recent": {
     "label": "Since 2021",
-    "citations": 500,
+    "citations": 501,
     "h_index": 10,
     "i10_index": 10
   },
@@ -61,12 +61,12 @@
       "year": 2024
     },
     {
-      "title": "Neural orchestration for multi-agent systems: A deep learning framework for optimal agent selection in multi-domain task environments",
-      "citations": 11,
+      "title": "Machine Vision and Deep Learning in Meat Processing: Enhancing Precision, Safety, Efficiency, and Sustainability—A Comprehensive Survey",
+      "citations": 12,
       "year": 2025
     },
     {
-      "title": "Machine Vision and Deep Learning in Meat Processing: Enhancing Precision, Safety, Efficiency, and Sustainability—A Comprehensive Survey",
+      "title": "Neural orchestration for multi-agent systems: A deep learning framework for optimal agent selection in multi-domain task environments",
       "citations": 11,
       "year": 2025
     },
