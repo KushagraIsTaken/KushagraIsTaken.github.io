@@ -1,12 +1,12 @@
 {
   "source": "https://scholar.google.com/citations?user=hZgi4BgAAAAJ",
-  "updated": "2026-12-07T13:15:48Z",
-  "citations": 510,
+  "updated": "2026-12-08T14:19:58Z",
+  "citations": 512,
   "h_index": 10,
   "i10_index": 10,
   "recent": {
     "label": "Since 2021",
-    "citations": 509,
+    "citations": 511,
     "h_index": 10,
     "i10_index": 10
   },
@@ -21,13 +21,13 @@
     },
     {
       "year": 2026,
-      "citations": 346
+      "citations": 348
     }
   ],
   "papers": [
     {
       "title": "Artificial Intelligence in Personalized Nutrition and Food Manufacturing: A Comprehensive Review of Methods, Applications, and Future Directions",
-      "citations": 198,
+      "citations": 199,
       "year": 2025
     },
     {
@@ -46,14 +46,14 @@
       "year": 2024
     },
     {
+      "title": "AI-ML applications in agriculture and food processing",
+      "citations": 15,
+      "year": 2025
+    },
+    {
       "title": "Artificial Intelligence Innovations: Inception of new horizons in food processing sector",
       "citations": 15,
       "year": 2023
-    },
-    {
-      "title": "AI-ML applications in agriculture and food processing",
-      "citations": 14,
-      "year": 2025
     },
     {
       "title": "IoT-based service allocation in edge computing using game theory",
@@ -186,7 +186,7 @@
       "year": 2023
     },
     {
-      "title": "Dynamic Linkage between Crude Oil Price, Energy Uncertainty and Gold Price Volatility in Five Leading Oil and Gold Consuming Nations: Insights from Ardl and Machine Learning …",
+      "title": "Dynamic Linkage between Crude Oil Price, Energy Uncertainty and Gold Price Volatility in Five Leading Oil and Gold Consuming Nations: Insights from Ardl and Machine Learning …",
       "citations": 0,
       "year": null
     }
