@@ -1,12 +1,12 @@
 {
   "source": "https://scholar.google.com/citations?user=hZgi4BgAAAAJ",
-  "updated": "2026-12-11T19:27:28Z",
-  "citations": 512,
+  "updated": "2026-12-12T18:04:36Z",
+  "citations": 516,
   "h_index": 10,
   "i10_index": 10,
   "recent": {
     "label": "Since 2021",
-    "citations": 511,
+    "citations": 515,
     "h_index": 10,
     "i10_index": 10
   },
@@ -17,22 +17,22 @@
     },
     {
       "year": 2025,
-      "citations": 129
+      "citations": 130
     },
     {
       "year": 2026,
-      "citations": 348
+      "citations": 351
     }
   ],
   "papers": [
     {
       "title": "Artificial Intelligence in Personalized Nutrition and Food Manufacturing: A Comprehensive Review of Methods, Applications, and Future Directions",
-      "citations": 200,
+      "citations": 201,
       "year": 2025
     },
     {
       "title": "AI-Driven Transformation in Food Manufacturing: A Pathway to Sustainable Efficiency and Quality Assurance",
-      "citations": 140,
+      "citations": 142,
       "year": 2025
     },
     {
@@ -96,6 +96,11 @@
       "year": 2026
     },
     {
+      "title": "The Token Tax: Measuring the Diminishing Returns of Test-Time Compute in Agentic Pipelines",
+      "citations": 2,
+      "year": 2026
+    },
+    {
       "title": "Novel agricultural techniques: an artificial intelligence and machine learning approach",
       "citations": 2,
       "year": 2026
@@ -117,11 +122,6 @@
     },
     {
       "title": "Optimization of Latent-Space Compression Using Game-Theoretic Techniques for Transformer-Based Vector Search",
-      "citations": 1,
-      "year": 2026
-    },
-    {
-      "title": "The Token Tax: Measuring the Diminishing Returns of Test-Time Compute in Agentic Pipelines",
       "citations": 1,
       "year": 2026
     },
@@ -186,7 +186,7 @@
       "year": 2023
     },
     {
-      "title": "Dynamic Linkage between Crude Oil Price, Energy Uncertainty and Gold Price Volatility in Five Leading Oil and Gold Consuming Nations: Insights from Ardl and Machine Learning …",
+      "title": "Dynamic Linkage between Crude Oil Price, Energy Uncertainty and Gold Price Volatility in Five Leading Oil and Gold Consuming Nations: Insights from Ardl and Machine Learning …",
       "citations": 0,
       "year": null
     }
