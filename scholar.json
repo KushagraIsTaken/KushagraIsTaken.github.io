@@ -1,12 +1,12 @@
 {
   "source": "https://scholar.google.com/citations?user=hZgi4BgAAAAJ",
-  "updated": "2026-12-12T18:04:36Z",
-  "citations": 516,
+  "updated": "2026-12-13T17:33:42Z",
+  "citations": 518,
   "h_index": 10,
   "i10_index": 10,
   "recent": {
     "label": "Since 2021",
-    "citations": 515,
+    "citations": 517,
     "h_index": 10,
     "i10_index": 10
   },
@@ -21,13 +21,13 @@
     },
     {
       "year": 2026,
-      "citations": 351
+      "citations": 353
     }
   ],
   "papers": [
     {
       "title": "Artificial Intelligence in Personalized Nutrition and Food Manufacturing: A Comprehensive Review of Methods, Applications, and Future Directions",
-      "citations": 201,
+      "citations": 203,
       "year": 2025
     },
     {
@@ -186,7 +186,7 @@
       "year": 2023
     },
     {
-      "title": "Dynamic Linkage between Crude Oil Price, Energy Uncertainty and Gold Price Volatility in Five Leading Oil and Gold Consuming Nations: Insights from Ardl and Machine Learning …",
+      "title": "Dynamic Linkage between Crude Oil Price, Energy Uncertainty and Gold Price Volatility in Five Leading Oil and Gold Consuming Nations: Insights from Ardl and Machine Learning …",
       "citations": 0,
       "year": null
     }
