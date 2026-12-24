@@ -1,12 +1,12 @@
 {
   "source": "https://scholar.google.com/citations?user=hZgi4BgAAAAJ",
-  "updated": "2026-12-23T09:54:27Z",
-  "citations": 528,
+  "updated": "2026-12-24T10:15:46Z",
+  "citations": 529,
   "h_index": 10,
   "i10_index": 10,
   "recent": {
     "label": "Since 2021",
-    "citations": 527,
+    "citations": 528,
     "h_index": 10,
     "i10_index": 10
   },
@@ -21,7 +21,7 @@
     },
     {
       "year": 2026,
-      "citations": 364
+      "citations": 365
     }
   ],
   "papers": [
@@ -32,7 +32,7 @@
     },
     {
       "title": "AI-Driven Transformation in Food Manufacturing: A Pathway to Sustainable Efficiency and Quality Assurance",
-      "citations": 145,
+      "citations": 146,
       "year": 2025
     },
     {
