@@ -1,12 +1,12 @@
 {
   "source": "https://scholar.google.com/citations?user=hZgi4BgAAAAJ",
-  "updated": "2026-12-27T10:12:19Z",
-  "citations": 534,
+  "updated": "2026-12-28T11:21:26Z",
+  "citations": 533,
   "h_index": 10,
   "i10_index": 10,
   "recent": {
     "label": "Since 2021",
-    "citations": 533,
+    "citations": 532,
     "h_index": 10,
     "i10_index": 10
   },
@@ -17,17 +17,17 @@
     },
     {
       "year": 2025,
-      "citations": 128
+      "citations": 129
     },
     {
       "year": 2026,
-      "citations": 367
+      "citations": 366
     }
   ],
   "papers": [
     {
       "title": "Artificial Intelligence in Personalized Nutrition and Food Manufacturing: A Comprehensive Review of Methods, Applications, and Future Directions",
-      "citations": 211,
+      "citations": 210,
       "year": 2025
     },
     {
