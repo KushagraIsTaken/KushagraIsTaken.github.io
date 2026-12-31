@@ -1,12 +1,12 @@
 {
   "source": "https://scholar.google.com/citations?user=hZgi4BgAAAAJ",
-  "updated": "2026-12-30T10:40:10Z",
-  "citations": 534,
+  "updated": "2026-12-31T10:47:06Z",
+  "citations": 537,
   "h_index": 10,
   "i10_index": 10,
   "recent": {
     "label": "Since 2021",
-    "citations": 533,
+    "citations": 536,
     "h_index": 10,
     "i10_index": 10
   },
@@ -21,23 +21,23 @@
     },
     {
       "year": 2026,
-      "citations": 367
+      "citations": 369
     }
   ],
   "papers": [
     {
       "title": "Artificial Intelligence in Personalized Nutrition and Food Manufacturing: A Comprehensive Review of Methods, Applications, and Future Directions",
-      "citations": 211,
+      "citations": 212,
       "year": 2025
     },
     {
       "title": "AI-Driven Transformation in Food Manufacturing: A Pathway to Sustainable Efficiency and Quality Assurance",
-      "citations": 148,
+      "citations": 149,
       "year": 2025
     },
     {
       "title": "Deep learning in industry 4.0: transforming manufacturing through data-driven innovation",
-      "citations": 52,
+      "citations": 53,
       "year": 2024
     },
     {
